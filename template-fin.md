@@ -32,7 +32,9 @@ I work at the intersection of **machine learning, financial text analysis, and L
 
 ## 📈 GitHub Stats
 
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username={{username}}&theme=tokyonight&animation=stagger&duration=10)
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username={{username}}&show_icons=true&theme=tokyonight&hide_border=true)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username={{username}}&theme=tokyonight&animation=stagger&duration=10)
 
 ## 📫 Let's Connect
 
